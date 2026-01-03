@@ -1,0 +1,113 @@
+{
+  "personal": {
+    "name": "Aminur Rashid Reza",
+    "title": "Full Stack Developer",
+    "greeting": "Hello, I'm",
+    "tagline": "Full Stack Developer | React & Next.js | Building scalable web solutions",
+    "specializations": ["Next.js", "React", "Full Stack Development", "QA Testing"],
+    "email": "aminurrr0416@gmail.com",
+    "github": "https://github.com/reza107-hub",
+    "linkedin": "https://www.linkedin.com/in/aminur-rashid-reza-213a00266/",
+    "location": "Remote",
+    "availability": "Available for Full-time & Remote Work",
+    "copyright": "© 2025 Aminur Rashid Reza. All rights reserved."
+  },
+  "navigation": [
+    { "name": "About", "href": "#about" },
+    { "name": "Skills", "href": "#skills" },
+    { "name": "Experience", "href": "#experience" },
+    { "name": "Projects", "href": "#projects" },
+    { "name": "Contact", "href": "#contact" }
+  ],
+  "about": {
+    "sectionTitle": "About Me",
+    "heading": "Full Stack Developer with QA Expertise",
+    "paragraphs": [
+      "I'm a full-stack developer specializing in Next.js and React, currently working as a full-stack developer and QA tester at Supreme Supports Ltd. I'm passionate about building scalable web applications and ensuring quality through comprehensive testing.",
+      "With 8+ months of professional experience and 3+ projects under my belt, I've worked with 120+ technologies across the stack. I have a strong foundation in frontend technologies and am actively learning backend frameworks like Laravel and React Native for cross-platform development.",
+      "I believe in clean code, best practices, and continuous learning. I'm a hard worker and quick learner who thrives in collaborative team environments and adapts quickly to new challenges."
+    ],
+    "highlights": ["scalable web applications", "comprehensive testing", "clean code", "continuous learning"],
+    "stats": [
+      { "value": "8+", "label": "Months Experience" },
+      { "value": "3+", "label": "Projects Completed" },
+      { "value": "120+", "label": "Technologies" },
+      { "value": "100%", "label": "Code Quality" }
+    ]
+  },
+  "skills": {
+    "sectionTitle": "Skills",
+    "heading": "Technologies I Work With",
+    "categories": [
+      {
+        "title": "Expertise",
+        "skills": ["HTML", "CSS", "React", "Tailwind CSS", "Express.js", "JavaScript"]
+      },
+      {
+        "title": "Comfortable With",
+        "skills": ["Next.js", "TypeScript", "MongoDB", "Mongoose", "Redux", "Firebase"]
+      },
+      {
+        "title": "Learning",
+        "skills": ["Laravel", "React Native", "Backend Development", "Mobile Development"]
+      },
+      {
+        "title": "Soft Skills",
+        "skills": ["Hard Worker", "Quick Learner", "Team Work", "Adaptability", "QA Testing"]
+      }
+    ]
+  },
+  "experience": {
+    "sectionTitle": "Experience",
+    "heading": "My Professional Journey",
+    "items": [
+      {
+        "type": "work",
+        "title": "Full Stack Developer & QA Tester",
+        "company": "Supreme Supports Ltd",
+        "period": "Present",
+        "description": [
+          "Develop full-stack web applications using Next.js and React",
+          "Perform manual QA testing for mobile applications",
+          "Work on ongoing projects including FoodGPT (AI culinary system) and tenant-based web applications",
+          "Learning Laravel and React Native to expand backend and mobile development skills"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Projects",
+    "heading": "Featured Work",
+    "items": [
+      {
+        "title": "Metropolitan System",
+        "description": "A comprehensive university management system streamlining admissions, faculty management, and student records. Features admin panel for course management, faculty dashboards for attendance tracking, and student portals for fee payment and academic records.",
+        "tags": ["React", "Express.js", "MongoDB", "Tailwind CSS", "Firebase"],
+        "featured": true,
+        "github": "https://github.com/reza107-hub/university-management-system-client",
+        "demo": "https://university-management-pr-fbe1c.web.app/"
+      },
+      {
+        "title": "FoodGPT",
+        "description": "An AI-powered culinary analysis system built with Next.js. Currently under development as part of Supreme Supports Ltd, this project demonstrates modern web application architecture and AI integration.",
+        "tags": ["Next.js", "AI Integration", "React", "TypeScript"],
+        "featured": true,
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "title": "Tenant-Based Web Application",
+        "description": "An ongoing Next.js project for managing tenant-related operations. Built for a corporate client at Supreme Supports Ltd, demonstrating enterprise-level web application development.",
+        "tags": ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+        "featured": true,
+        "github": "#",
+        "demo": "#"
+      }
+    ]
+  },
+  "contact": {
+    "sectionTitle": "Contact",
+    "heading": "Let's Work Together",
+    "description": "I'm open to part-time positions, remote work, and freelance projects. Feel free to reach out to discuss collaboration opportunities!"
+  }
+}
